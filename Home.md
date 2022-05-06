@@ -7,6 +7,7 @@ Welcome to the CS346_DinoGame_Raghad-Norah-Shatha wiki!
 <li>Techniques</li>
 <li>About theme</li>
 <li>Challenges</li>
+<li>Screenshots</li>
 <li>Conclusion</li>
 </ul>
 <h1>Introduction</h1>
@@ -38,3 +39,18 @@ Welcome to the CS346_DinoGame_Raghad-Norah-Shatha wiki!
   </ul>
  <h1>Conclusion</h1>
   <p>We learned how to connect php with database and how to insert values. Also, connect JavaScript with php. </p>
+<h1>Screenshots</h1>
+<ul>
+  <li>Sign up
+![image](https://user-images.githubusercontent.com/95289405/167218078-a8506c67-aa28-4cb8-9098-5f682acfab44.png)</li>
+<li>Log in
+![image](https://user-images.githubusercontent.com/95289405/167218113-a432c27a-91cb-43a5-9a42-1c982118ab19.png)</li>
+<li>Start game
+![image](https://user-images.githubusercontent.com/95289405/167218148-5858749e-b290-4ec2-a455-fefe807951a5.png)
+</li>
+<li>Log out
+![image](https://user-images.githubusercontent.com/95289405/167218186-cfd84304-ac48-4270-b12a-c019ab2ed96f.png)
+<br>
+![image](https://user-images.githubusercontent.com/95289405/167218215-d5506005-1f20-41bb-babd-e329db53132b.png)
+</li>
+</ul>
