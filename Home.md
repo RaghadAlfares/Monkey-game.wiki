@@ -48,11 +48,14 @@ Welcome to the CS346_DinoGame_Raghad-Norah-Shatha wiki!
 
 ![](https://user-images.githubusercontent.com/95289405/167218113-a432c27a-91cb-43a5-9a42-1c982118ab19.png)</li>
 <li>Start game
+
 ![](https://user-images.githubusercontent.com/95289405/167218148-5858749e-b290-4ec2-a455-fefe807951a5.png)
 </li>
 <li>Log out
+
 ![](https://user-images.githubusercontent.com/95289405/167218186-cfd84304-ac48-4270-b12a-c019ab2ed96f.png)
 <br>
+
 ![](https://user-images.githubusercontent.com/95289405/167218215-d5506005-1f20-41bb-babd-e329db53132b.png)
 </li>
 </ul>
